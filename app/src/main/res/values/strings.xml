@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ludo Arena</string>
+    <string name="tab_play">Play</string>
+    <string name="tab_wallet">Wallet</string>
+    <string name="tab_history">History</string>
+    <string name="tab_owner">Owner</string>
+    <string name="local_mode_banner">Local device mode active • Cloud sync requires Firebase</string>
+    <string name="hero_title">Quick Ludo Match</string>
+    <string name="hero_subtitle">Pick your entry coins, roll the dice, and beat your opponent.</string>
+    <string name="btn_play_now">Play Now</string>
+    <string name="btn_create_table">Create Table</string>
+    <string name="btn_add_coins">Add</string>
+    <string name="btn_submit_deposit">Submit Deposit Request</string>
+    <string name="btn_upload_qr">Upload QR Image</string>
+    <string name="btn_attach_screenshot">Attach Screenshot</string>
+    <string name="deposit_pending_note">Requests stay Pending until the owner verifies and approves them.</string>
+</resources>

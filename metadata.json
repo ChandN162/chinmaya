@@ -1,0 +1,6 @@
+{
+  "name": "Ludo Arena",
+  "description": "Simple online Ludo match arena with live player lobbies, entry-coin challenges, and QR deposit requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
